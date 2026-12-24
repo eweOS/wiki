@@ -1,11 +1,11 @@
 ---
 title: dinit
-description: 
-published: 1
-date: 2024-07-27T14:52:03.877Z
-tags: 
+description: ''
+published: true
+date: '2026-12-24T11:43:24.088Z'
+tags: []
 editor: markdown
-dateCreated: 2023-11-24T01:41:21.463Z
+dateCreated: '2023-11-24T01:41:21.463Z'
 ---
 
 > dinit service files is maintained in [eweOS/dinit-services](https://github.com/eweOS/dinit-services/)
@@ -13,6 +13,7 @@ dateCreated: 2023-11-24T01:41:21.463Z
 
 # bootflow
 
+::block-plantuml{align="center"}
 ```plantuml
 @startuml
 
@@ -49,7 +50,7 @@ state login.target: System is now prepared for user to login
 state system: All system services are launched
 state boot: All services are launched
 state boot.d #lightgrey: All services in /etc/dinit.d/boot.d 
-state system.boot.d #lightgrey: All services in /usr/lib/dinit/system/boot.d
+state "system.boot.d" as system_boot_d #lightgrey : All services in /usr/lib/dinit/system/boot.d
 state boot.user #lightblue: User service entrypoint
 state global.user.boot.d #lightgrey: All services in /usr/lib/dinit/user/boot.d
 state local.user.boot.d #lightgrey: All services in ~/.config/dinit.d/boot.d
@@ -118,13 +119,15 @@ dbus --> seatd
 seatd -[dotted]-> login.target
 rc.target --> greetd
 greetd -[dotted]-> login.target
-system.boot.d --> system
+system_boot_d --> system
 boot.d --> boot
 greetd -[dotted]-> boot.user
 boot.user --> global.user.boot.d
 boot.user --> local.user.boot.d
 @enduml
 ```
+::
+
 
 # System Services
 
