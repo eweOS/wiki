@@ -1,16 +1,16 @@
 ---
 title: eweOS Wiki
 description: Too Young - Too Simple - Sometimes Naive
-published: 1
-date: 2026-01-27T15:25:10.001Z
-tags: 
+published: true
+date: '2026-12-24T11:35:52.937Z'
+tags: []
 editor: markdown
-dateCreated: 2023-02-13T14:12:29.050Z
+dateCreated: '2023-02-13T14:12:29.050Z'
 ---
 
 <div style="display: inline-block; padding-top: 20px;">
 <img src="/logo.png" alt="eweOS Logo" width="100" style="float: left; margin-right: 10px;"/>
-eweOS is an musl-based, lightweight, general-purpose Linux distribution, which adopts musl libc and busybox to the latest versions of software with a rolling-release model. Also, it's fun!
+eweOS is a musl-based, lightweight, general-purpose Linux distribution, which adopts musl libc and busybox to the latest versions of software with a rolling-release model. Also, it's fun!
 </div>
 
 ## Useful Links
